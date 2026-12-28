@@ -1,121 +1,110 @@
-/** @import must precede all other statements */
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
-
 @import "tailwindcss";
 
-/* Theme, content globs, and plugins are declared in tailwind.config.ts. */
 @config "../tailwind.config.ts";
 
 @layer base {
-  /**
-   * Tailwind CSS theme
-   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
-   * A different format will require also updating the theme in tailwind.config.ts.
-  */
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
-
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
-
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
-
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
-
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
-
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
-
-    --radius: 0.5rem;
-
-    --sidebar-background: 0 0% 98%;
-
-    --sidebar-foreground: 240 5.3% 26.1%;
-
-    --sidebar-primary: 240 5.9% 10%;
-
-    --sidebar-primary-foreground: 0 0% 98%;
-
-    --sidebar-accent: 240 4.8% 95.9%;
-
-    --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    color-scheme: light;
+    --background: #dce0e0;
+    --foreground: #13110f;
+    --muted: #888b88;
+    --faint: #a4a7a5;
+    --card: rgb(255 255 255 / 0.04);
+    --card-strong: rgb(255 255 255 / 0.72);
+    --border: rgb(255 255 255 / 0.75);
+    --line: rgb(255 255 255 / 0.6);
+    --skeleton: rgb(255 255 255 / 0.72);
+    --nav: rgb(255 255 255 / 0.08);
+    --control: rgb(19 17 15 / 0.045);
+    --track: rgb(255 255 255 / 0.08);
+    --nav-idle: #a0a3a1;
+    --nav-active: #bf8a57;
+    --gold: #a8975b;
+    --copper: #7e5636;
+    --sage: #868a7e;
+    --sky: #aac7ce;
+    --cream: #c4b98a;
+    --banner: #c2b88a;
+    --gain: #ab9c6c;
+    --danger: #d5193d;
+    --aurora:
+      radial-gradient(260px 230px at 29% 90px, #ccd7da 0%, rgb(204 215 218 / 0) 100%),
+      radial-gradient(230px 200px at 90% 100px, #d5dad3 0%, rgb(213 218 211 / 0) 100%),
+      radial-gradient(300px 300px at 80% 640px, #d9ddd8 0%, rgb(217 221 216 / 0) 100%),
+      #dce0e0;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
-  }
-}
-
-@layer base {
-  * {
-    @apply border-border;
+    color-scheme: dark;
+    --background: #101316;
+    --foreground: #edeff1;
+    --muted: #949798;
+    --faint: #64686a;
+    --card: rgb(255 255 255 / 0.04);
+    --card-strong: rgb(255 255 255 / 0.07);
+    --border: rgb(255 255 255 / 0.14);
+    --line: rgb(255 255 255 / 0.09);
+    --skeleton: rgb(255 255 255 / 0.1);
+    --nav: rgb(255 255 255 / 0.08);
+    --control: rgb(255 255 255 / 0.04);
+    --track: rgb(255 255 255 / 0.08);
+    --nav-idle: #949798;
+    --nav-active: #bd8b5b;
+    --gold: #c7ba8d;
+    --copper: #bd8b5b;
+    --sage: #99a29d;
+    --sky: #a9c6cf;
+    --cream: #dacfaa;
+    --banner: #d9cfae;
+    --gain: #bbac7d;
+    --danger: #ff5d7a;
+    --aurora:
+      radial-gradient(270px 250px at 29% 90px, #434e51 0%, rgb(67 78 81 / 0) 100%),
+      radial-gradient(230px 210px at 90% 100px, #30322e 0%, rgb(48 50 46 / 0) 100%),
+      radial-gradient(300px 300px at 80% 620px, #1a1c1a 0%, rgb(26 28 26 / 0) 100%),
+      linear-gradient(180deg, #111519 0%, #0e1114 50%, #131516 100%);
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background font-sans text-foreground antialiased;
   }
 
-  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
-    overflow-wrap: anywhere;
-    word-break: break-word;
+  input {
+    @apply bg-transparent outline-none;
   }
 
-  pre,
-  code {
-    overflow-x: auto;
-    white-space: pre;
+  input::placeholder {
+    color: var(--faint);
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+
+  input:focus-visible {
+    outline: none;
+  }
+}
+
+@layer components {
+  .aurora {
+    background: var(--aurora);
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-bold uppercase leading-[14px] tracking-[0.18em] text-muted;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
 }
